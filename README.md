@@ -119,6 +119,11 @@ DBT_Learnings/
 └── README.md          # Project documentation
 ```
 
+## Model Lineage
+<p align="center">
+  <img src="model_DAG.png" width="800">
+</p>
+
 ## Technology Stack
 
 | Technology | Purpose |
